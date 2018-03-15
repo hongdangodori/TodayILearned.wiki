@@ -8,6 +8,6 @@
 
 `if let schemaIDValue = bypassJson[ByPassLogKeys.schemaID] as? Int64 { `
 
-`\tschemaID = schemaIDValue`
+`schemaID = schemaIDValue`
 
 `}`

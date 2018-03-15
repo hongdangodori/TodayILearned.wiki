@@ -5,6 +5,9 @@
 
 2. 
 `schemaID = schemaDataBrokenValue`
+
 `if let schemaIDValue = bypassJson[ByPassLogKeys.schemaID] as? Int64 { `
-    `schemaID = schemaIDValue`
+
+`    schemaID = schemaIDValue`
+
 `}`
